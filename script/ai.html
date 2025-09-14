@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+function validateForm() {
+ var x = document.forms["iubForm"]["fullName"].value;
+ if (x == "") {
+    alert("Full name must be filled out");
+    return false;
+ }
+}
+</script>
+</head>
+<body>
+
+<form name="iubForm" action="/submit_url" onsubmit="return validateForm()" method="post">
+ Full name: <input type="text" name="fullName">
+ <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function myFun(){
+            var correct_way=/^[A-Za-z]+$/;
+            var emailPattren=/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/;
+            var phoneno = /^\d{10}$/;
+            var name=document.getElementById("name").value;
+            var email= document.getElementById("email").value;
+            var mobilno= document.getElementById("phone").value;
+            
+
+            if(name==""){
+                document.getElementById("Message").innerHTML="** Please fill name";
+                return false;
+            }
+            
+            if(name.match(correct_way))
+                true;
+       
+       
+        if(email==""){
+                document.getElementById("errormessage").innerHTML="** Please fill email";
+                return false;
+            }
+        if(email.match(emailPattren)){
+            document.getElementById("errormessage")+="email";
+            return false;
+        }
+        
+        if(email.charAt(email.length-4)!='.') {
+            document.getElementById("errormessage").innerHTML="** Invalid  . position at 4";
+            return false;
+        }
+        
+        if(mobilno==""){
+            document.getElementById("error_message").innerHTML="** Please fill phone number";
+            return false
+        }
+        if(phone.match(phoneno))
+        if(isNaN(mobilno)){
+            document.getElementById("error_message").innerHTML="** Enter only numeric data";
+            return false;
+        }
+        if(mobilno.length<10){
+            document.getElementById("error_message").innerHTML="** Mobil number must be 10 digits";
+            return false;
+        }
+        
+        
+           
+        
+        }
+    </script>
+    <form  name="myForm" onsubmit="return myFun()">
+        Name: <input type="text" id="name" value=""> <span id="Message"> </span><br><br>
+        Name: <input type="text" id="fname" value="">
+         Email <input type="text" id="email" value=""><span id="errormessage"> </span> <br><br>
+        Mobil-no <input type="text" id="phone" value=""><span id="error_message"> </span><br><br>
+        Name: <input type="text" id="ame" value="">
+        Name: <input type="text" id="name" value="">
+        Name: <input type="text" id="name" value="">
+        Name: <input type="text" id="name" value="">
+
+        <input type="submit" value="Submit">
+        
+</body>
+</html>

@@ -1,0 +1,14 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#shape{
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    display: none;
+    position:relative;
+    
+}
+#time{
+    font-weight: bold;
+}
